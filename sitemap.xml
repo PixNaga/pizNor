@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pixnaga.github.io/pizNor/logo-full.png</image:loc>
+      <image:title>PixNaga Logo — Photo to PDF, Merge PDF, PDF Compressor &amp; Photo Resizer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixnaga.github.io/pizNor/og-image.png</image:loc>
+      <image:title>PixNaga Photo and PDF Studio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/photo-to-pdf.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/merge-pdf.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/compress-pdf.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/split-pdf.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/photo-resizer.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pixnaga.github.io/pizNor/manual.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
